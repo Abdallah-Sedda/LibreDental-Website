@@ -7,72 +7,106 @@ import Base from "../layouts/Base.astro";
   fullTitle
   description="LibreDental is a free, open-source dental practice management system for Linux and Windows. Local-first, Apache 2.0 licensed, no subscriptions or license keys."
 >
-  <div class="wrap hero">
-    <h1>Dental practice software that belongs to its users</h1>
-    <p class="lead">
-      LibreDental is a free, open-source practice management system for dental
-      offices. It runs as a native desktop app on Linux and Windows, keeps your
-      patient data on your own computers, and never asks for a subscription.
-    </p>
-    <div class="hero-actions">
-      <a class="button button-primary" href="/download/">Download</a>
-      <a class="button button-secondary" href="/docs/">Read the docs</a>
+  <section class="hero-band">
+    <div class="wrap hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-mark"></span> Open source · Early Beta</p>
+        <h1>Dental software, built in the open.</h1>
+        <p class="lead">
+          LibreDental is an open-source practice management platform for dental
+          offices. Explore the current app, review the code, and help shape what
+          comes next.
+        </p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="/download/">Download</a>
+          <a class="button button-secondary" href="/docs/">Read the docs</a>
+        </div>
+      </div>
+
+      <figure class="app-preview">
+        <div class="laptop-mockup">
+          <div class="app-preview-frame">
+            <img
+              src="/app-charting-demo.png"
+              alt="LibreDental app showing the Dental Charting view with an odontogram and synthetic demo records."
+              width="1272"
+              height="800"
+              loading="eager"
+            />
+          </div>
+        </div>
+        <figcaption>
+          <span class="preview-dot"></span>
+          Current app interface · synthetic demo records
+        </figcaption>
+      </figure>
+
+      <div class="card-grid">
+        <div class="card">
+          <h3>Free, for good</h3>
+          <p>Apache 2.0 licensed, with source code available for review and contribution.</p>
+        </div>
+        <div class="card">
+          <h3>Local-first</h3>
+          <p>The app uses local SQLite storage, with a server mode for clinic workstations.</p>
+        </div>
+        <div class="card">
+          <h3>One PC or a whole office</h3>
+          <p>Use the desktop app locally or explore the documented server mode.</p>
+        </div>
+      </div>
     </div>
+  </section>
 
-    <div class="card-grid">
-      <div class="card">
-        <h3>Free, for good</h3>
-        <p>
-          Apache 2.0 licensed. No update fees, no license keys, and no paid
-          tier holding back core features.
-        </p>
+  <section class="capabilities-band">
+    <div class="wrap capabilities">
+      <div class="section-heading">
+        <p class="section-kicker">THE APPLICATION</p>
+        <h2>What it does</h2>
+        <p class="section-intro">A practice management platform with core workflows documented in the current app.</p>
       </div>
-      <div class="card">
-        <h3>Local-first</h3>
-        <p>
-          Data lives in a local database on your own machine. It doesn't depend
-          on anyone's cloud, and backing up means copying a folder.
-        </p>
-      </div>
-      <div class="card">
-        <h3>One PC or a whole office</h3>
-        <p>
-          Use the desktop app on a single computer, or run the server on one PC
-          and connect other workstations from a web browser.
-        </p>
-      </div>
+      <ul class="capability-list">
+        <li>
+          <strong>Patient management:</strong> demographics, clinical history,
+          insurance tracking, and communication records.
+        </li>
+        <li>
+          <strong>Charting:</strong> an interactive odontogram with surface-level
+          restoration history and treatment planning.
+        </li>
+        <li>
+          <strong>Scheduling:</strong> multi-provider, multi-operatory calendar
+          with appointment status updates and conflict checks.
+        </li>
+        <li>
+          <strong>Billing:</strong> patient accounts, fee schedules, claims,
+          adjustments, and reporting.
+        </li>
+        <li>
+          <strong>Local-first storage:</strong> SQLite data stored locally, with
+          server mode available for workstations on a clinic network.
+        </li>
+      </ul>
+
+      <p class="muted">
+        LibreDental is in early beta and is not ready for real patient data yet.
+        Explore the <a href="/download/">download options</a> and use demo data
+        for evaluation.
+      </p>
     </div>
-  </div>
+  </section>
 
-  <div class="wrap">
-    <hr />
-    <h2>What it does</h2>
-    <ul>
-      <li>
-        <strong>Patients:</strong> demographics, clinical history, insurance, and
-        documents and X-rays, including DICOM.
-      </li>
-      <li>
-        <strong>Charting:</strong> an interactive odontogram with surface-level
-        restoration history and treatment planning.
-      </li>
-      <li>
-        <strong>Scheduling:</strong> multi-provider, multi-operatory calendar
-        with day, week, month and agenda views, plus SMS and email reminders.
-      </li>
-      <li>
-        <strong>Billing:</strong> patient ledgers and payments, fee schedules,
-        and insurance claims (X12 837D) with optional clearinghouse submission.
-      </li>
-      <li>
-        <strong>Audit trail:</strong> a separate log of who changed patient,
-        clinical and billing data, and when.
-      </li>
-    </ul>
-
-    <p class="muted">
-      LibreDental is in early alpha and not ready for real patient data yet.
-      You're welcome to <a href="/download/">try it with demo data</a>.
-    </p>
-  </div>
+  <section class="contribution-cta">
+    <div class="wrap contribution-cta-inner">
+      <div>
+        <p class="section-kicker">OPEN SOURCE, EARLY BETA</p>
+        <h2>Help improve LibreDental</h2>
+        <p>
+          Dental professionals, practices, and developers can help test
+          workflows, share feedback, and improve the project.
+        </p>
+      </div>
+      <a class="button button-primary" href="/contribute/">Explore ways to contribute</a>
+    </div>
+  </section>
 </Base>
