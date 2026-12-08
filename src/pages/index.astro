@@ -1,5 +1,6 @@
 ---
 import Base from "../layouts/Base.astro";
+import { betaSignupUrl } from "../site";
 ---
 
 <Base
@@ -71,8 +72,11 @@ import Base from "../layouts/Base.astro";
     </ul>
 
     <p class="muted">
-      LibreDental is in early beta and not ready for real patient data yet.
-      You're welcome to <a href="/download/">try it with demo data</a>.
+      LibreDental is in early beta and we're looking for beta testers.
+      <a href="/download/">Try it with demo data</a>, then
+      <a href={betaSignupUrl} target="_blank" rel="noopener noreferrer"
+        >sign up to be a beta tester</a
+      >.
     </p>
   </div>
 </Base>

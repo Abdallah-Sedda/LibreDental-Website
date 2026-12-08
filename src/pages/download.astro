@@ -1,7 +1,7 @@
 ---
 import Base from "../layouts/Base.astro";
 import OsIcon from "../components/OsIcon.astro";
-import { releasesUrl, latestDownload } from "../site";
+import { releasesUrl, latestDownload, betaSignupUrl } from "../site";
 
 // Each row is [label, detail, x64 asset, ARM64 asset].
 type Row = [string, string, string, string];
@@ -96,17 +96,18 @@ const sections = [
   <div class="wrap">
     <h1>Download LibreDental</h1>
     <div class="notice" role="note">
-      <p class="notice-title">Early beta software: do not use with real patient data</p>
+      <p class="notice-title">Early beta: help us test LibreDental</p>
       <p>
-        LibreDental is in early beta. Features change between
-        releases and data loss is possible. Use it to try things out, with the
-        demo data below or made-up records, but keep running your practice on
-        your current system for now.
+        LibreDental is in early beta and features still change between
+        releases. Try it out with the demo data below, then
+        <a href={betaSignupUrl} target="_blank" rel="noopener noreferrer"
+          >sign up to be a beta tester</a
+        > and tell us what works and what doesn't.
       </p>
     </div>
 
     <p class="lead">
-      These links always point at the latest beta release. Check the
+      These links always point at the latest release. Check the
       <a href={releasesUrl}>release notes</a> for what changed.
     </p>
 

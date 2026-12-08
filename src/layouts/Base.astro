@@ -2,6 +2,7 @@
 import Header from "../components/Header.astro";
 import Footer from "../components/Footer.astro";
 import "../styles/global.css";
+import { betaSignupUrl } from "../site";
 
 interface Props {
   title: string;
@@ -72,9 +73,12 @@ const structuredData = {
     <a class="skip-link" href="#main">Skip to content</a>
     <div class="wip-banner">
       <div class="wrap">
-        <strong class="beta-badge">Early Beta</strong> LibreDental is improving
-        and needs more testing and refinement. It is not ready for real patient
-        data yet, and this website is still a work in progress.
+        We're looking for beta testers. Try LibreDental and help shape where it goes next.
+        <a
+          href={betaSignupUrl}
+          target="_blank"
+          rel="noopener noreferrer">Sign up to be a beta tester</a
+        >.
       </div>
     </div>
     <Header />

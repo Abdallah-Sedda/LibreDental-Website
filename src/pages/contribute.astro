@@ -5,6 +5,7 @@ import {
   issuesUrl,
   discussionsUrl,
   contactEmail,
+  betaSignupUrl,
 } from "../site";
 ---
 
@@ -24,10 +25,21 @@ import {
         <p class="beta-invitation-label">Early beta contributors</p>
         <h2 id="beta-invitation-title">Help shape LibreDental</h2>
         <p>
-          Choose the path that fits your experience to see how you can help.
+          Sign up to be a beta tester, or choose the path that fits your
+          experience to see how else you can help.
         </p>
       </div>
-      <a class="button button-primary" href="#contributor-options">Explore ways to contribute</a>
+      <div class="beta-invitation-actions">
+        <a
+          class="button button-primary"
+          href={betaSignupUrl}
+          target="_blank"
+          rel="noopener noreferrer">Sign up to be a beta tester</a
+        >
+        <a class="button button-secondary" href="#contributor-options"
+          >Explore ways to contribute</a
+        >
+      </div>
     </section>
 
     <h2>Ways to contribute</h2>
@@ -101,6 +113,11 @@ import {
       feedback is some of the most valuable help we can get.
     </p>
     <ul>
+      <li>
+        <a href={betaSignupUrl} target="_blank" rel="noopener noreferrer"
+          >Sign up to be a beta tester</a
+        > so we can get in touch and hear how it goes.
+      </li>
       <li>
         <a href="/download/">Try LibreDental with demo data</a> and tell us
         what's missing, confusing or wrong for how your practice actually works.

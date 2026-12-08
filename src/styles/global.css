@@ -68,24 +68,26 @@ main {
 /* ---------- release status ---------- */
 
 .wip-banner {
-  background: var(--bg);
-  color: var(--text);
-  border-bottom: 1px solid var(--border);
+  background: var(--warn-bg);
+  color: var(--warn-text);
+  border-bottom: 1px solid var(--warn-border);
   font-size: 0.875rem;
   line-height: 1.5;
   padding-block: 0.5rem;
+  text-align: center;
+  text-wrap: balance;
 }
 
-.beta-badge {
-  display: inline-block;
-  margin-right: 0.4rem;
-  padding: 0.08rem 0.55rem;
-  border-radius: 999px;
-  background: var(--accent);
-  color: var(--accent-contrast);
-  font-size: 0.78rem;
-  letter-spacing: 0.03em;
-  vertical-align: baseline;
+/* The banner spans the page rather than the narrow reading column, so the
+   call to action stays on one line wherever there's room for it. */
+.wip-banner .wrap {
+  max-width: none;
+}
+
+.wip-banner a {
+  color: inherit;
+  font-weight: 600;
+  white-space: nowrap;
 }
 
 .beta-invitation {
@@ -119,6 +121,12 @@ main {
 .beta-invitation p:not(.beta-invitation-label) {
   margin: 0;
   color: var(--text-muted);
+}
+
+.beta-invitation-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
 }
 
 .contributor-options .card {
